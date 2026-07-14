@@ -1,0 +1,6 @@
+{
+  "name": "Radar Hours Log",
+  "description": "Track, calculate, and store radar operating hours with automated subsystem offset calculations, manual overrides, and professional PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
